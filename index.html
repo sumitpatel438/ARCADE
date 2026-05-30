@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArcadeStream - Play Instantly</title>
+    <!-- Linking the external CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation Bar -->
+    <header>
+        <a href="#" class="logo">ARCADE<span>STREAM</span></a>
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#">Action</a>
+            <a href="#">Puzzle</a>
+            <a href="#">Arcade</a>
+            <a href="#">About</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        
+        <!-- Game Player Area (Main Stage) -->
+        <section class="player-section">
+            <div class="player-header">
+                <div class="player-header-left">
+                    <span class="player-title" id="active-game-title">Loading...</span>
+                    <span class="control-tip">⚠️ Tip: Click the game viewport to enable keyboard inputs!</span>
+                </div>
+                <button class="fullscreen-btn" id="fullscreen-btn">Maximize</button>
+            </div>
+            <div class="game-viewport" id="game-container">
+                <!-- Loading Spinner -->
+                <div class="game-loader" id="game-loader">
+                    <div class="spinner"></div>
+                    <p>Loading Game...</p>
+                </div>
+                <!-- Iframes are used to embed web-based games directly -->
+                <iframe id="game-iframe" src="" allow="autoplay; keyboard; gamepad" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <!-- Category Selectors -->
+        <div class="categories" id="category-container">
+            <button class="category-tab active" data-filter="all">All Games</button>
+            <button class="category-tab" data-filter="popular">Popular</button>
+            <button class="category-tab" data-filter="puzzle">Puzzle</button>
+            <button class="category-tab" data-filter="retro">Retro</button>
+            <button class="category-tab" data-filter="arcade">Arcade</button>
+        </div>
+
+        <!-- Catalog Section -->
+        <section>
+            <h2 class="grid-title">Available Games</h2>
+            <div class="game-grid" id="game-grid">
+
+                <!-- Game Card 1 (Flappy Bird) -->
+                <div class="game-card" data-name="Flappy Bird" data-url="https://nebez.github.io/floppybird/" data-categories="retro popular">
+                    <div class="card-thumbnail">🐦</div>
+                    <div class="card-info">
+                        <div class="card-name">Flappy Bird</div>
+                        <div class="card-meta">
+                            <span>Retro</span>
+                            <span>⭐ 4.3</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 2 (Snake Game - Offline Local Build) -->
+                <div class="game-card" data-name="Snake Game" data-url="local-snake" data-categories="arcade popular retro">
+                    <div class="card-thumbnail">🐍</div>
+                    <div class="card-info">
+                        <div class="card-name">Retro Snake</div>
+                        <div class="card-meta">
+                            <span>Arcade</span>
+                            <span>⭐ 4.7</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 3 (2048 - Offline Local Build) -->
+                <div class="game-card" data-name="2048" data-url="local-2048" data-categories="puzzle popular">
+                    <div class="card-thumbnail">🔢</div>
+                    <div class="card-info">
+                        <div class="card-name">2048</div>
+                        <div class="card-meta">
+                            <span>Puzzle</span>
+                            <span>⭐ 4.8</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 4 (Tetris - Offline Local Build) -->
+                <div class="game-card" data-name="Tetris" data-url="local-tetris" data-categories="arcade puzzle popular">
+                    <div class="card-thumbnail">🧱</div>
+                    <div class="card-info">
+                        <div class="card-name">Tetris Classic</div>
+                        <div class="card-meta">
+                            <span>Arcade</span>
+                            <span>⭐ 4.6</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 5 (O X Game - Offline Local Build) -->
+                <div class="game-card" data-name="O X Game" data-url="local-tictactoe" data-categories="puzzle">
+                    <div class="card-thumbnail">❌⭕</div>
+                    <div class="card-info">
+                        <div class="card-name">O X Game</div>
+                        <div class="card-meta">
+                            <span>Puzzle</span>
+                            <span>⭐ 4.4</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 6 (Pacman - Offline Local Build) -->
+                <div class="game-card" data-name="Pacman" data-url="local-pacman" data-categories="retro arcade popular">
+                    <div class="card-thumbnail">🟡</div>
+                    <div class="card-info">
+                        <div class="card-name">Pacman Classic</div>
+                        <div class="card-meta">
+                            <span>Retro</span>
+                            <span>⭐ 4.5</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 ArcadeStream. No Downloads. Play instantly in your web browser.</p>
+    </footer>
+
+    <!-- Linking the external JavaScript file -->
+    <script src="script.js" defer></script>
+</body>
+</html>
